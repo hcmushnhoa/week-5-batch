@@ -1,0 +1,6 @@
+export SPARK_HOME="/workspaces/week-5-batch/spark/spark-3.5.6-bin-hadoop3"
+export PATH="$SPARK_HOME/bin:$PATH"
+export JAVA_HOME="$HOME/java/current"
+export PATH="$JAVA_HOME/bin:$PATH"
+export PYTHONPATH="${SPARK_HOME}/python/:$PYTHONPATH"
+export PYTHONPATH="${SPARK_HOME}/python/lib/py4j-0.10.9.7-src.zip;$PYTHONPATH"
